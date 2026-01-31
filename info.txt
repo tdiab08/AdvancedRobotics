@@ -1,0 +1,7 @@
+
+our code for the submission is: VO_212083307_325234987.py
+
+this code runs via cmd: python VO_212083307_325234987.py img1.jpg img2.jpg K.npy
+and prints (and returns if that help) 'R, t' -> ('3x3','3x1')
+
+in the word file we have our journey to find the best code, we included the code that we didnt use as the end just to see the process

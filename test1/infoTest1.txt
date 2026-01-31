@@ -1,0 +1,5 @@
+code: a2mp4_call_finalee.py
+we run it in cmd via: python a2mp4_call_finalee.py IMG_7425.mp4 K.npy --every 2 --out traj.npy
+and run bmp4.py for the ARUCO test
+compareTraj.py compares both codes visually
+
